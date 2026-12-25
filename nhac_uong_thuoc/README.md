@@ -16,6 +16,7 @@ Dự án đồng hồ thời gian thực kiêm nhắc lịch uống thuốc ch�
 > | Thư viện cần cài | **`Rtc by Makuna`**, **`DHT sensor library` (by Adafruit)** *(LiquidCrystal có sẵn)* |
 > | Chân Arduino sử dụng | `D2`–`D12`, `A4`, `A5` *(chừa trống `D0`/`D1` cho Serial, `A0`–`A3`, và tắt đèn `L` ở `D13`)* |
 
+Video demo: https://www.youtube.com/watch?v=RD0YS3TM70I
 ---
 
 ## Mục lục
