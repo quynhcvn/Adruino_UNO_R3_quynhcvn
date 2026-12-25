@@ -14,6 +14,7 @@ Dự án đồng hồ thời gian thực hiển thị trên **LED 7 thanh 4 số
 > | Thư viện cần cài | **`Rtc by Makuna`** |
 > | Chân Arduino sử dụng | `D2`–`D12`, `A0`–`A5` (chừa trống `D0`/`D1` cho Serial và `D13`) |
 
+Video demo: https://youtu.be/3okHHw8mytE
 ---
 
 ## Mục lục
